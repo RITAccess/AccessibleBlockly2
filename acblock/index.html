@@ -29,7 +29,11 @@
     </nav>
     <div style="display: flex; height: 90%;">
         <div id="blocklyDiv" class="editor-panel"></div>
-        <div id="blockReader" aria-live="assertive" aria-relevant="all"></div>
+        <div id="blockReader"
+             class="visually-hidden"
+             aria-live="assertive"
+             aria-atomic="true"
+             role="status"></div>
         <div class="execution-panel">
             <div class="flex-space">
                 <button id="runButton" class="run-button">Run <i class="fas fa-play-circle"></i></button>
