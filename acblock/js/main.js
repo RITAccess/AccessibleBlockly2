@@ -52,7 +52,12 @@ async function loadProgramXmlToTextArea(selectElementId = "programSelect", textA
     const filename = select.value;
     if (!filename) return;
 
-    textArea.value = program1;
+    if (filename === 'program2') {
+       textArea.value = program2;
+    } else {
+        textArea.value = program1;
+    }
+
 
     if (1==1) {
         return
@@ -220,4 +225,175 @@ const program1 = "<xml xmlns=\"https://developers.google.com/blockly/xml\">\n" +
     "            </block>\n" +
     "        </value>\n" +
     "    </block>\n" +
+    "</xml>\n";
+
+const program2 = "<xml xmlns=\"https://developers.google.com/blockly/xml\">\n" +
+    "  <variables>\n" +
+    "    <variable id=\"_B_E*Y0K$9o[3/J~k(_g\">pet</variable>\n" +
+    "    <variable id=\"2B~QvD0PXYI-cO8Iklgj\">timer</variable>\n" +
+    "  </variables>\n" +
+    "  <block type=\"variables_set\" id=\"setTimer\" x=\"70\" y=\"40\">\n" +
+    "    <field name=\"VAR\" id=\"2B~QvD0PXYI-cO8Iklgj\">timer</field>\n" +
+    "    <value name=\"VALUE\">\n" +
+    "      <shadow type=\"math_number\" id=\"r#;@Ia?##tym~QgSOZ;I\">\n" +
+    "        <field name=\"NUM\">3</field>\n" +
+    "      </shadow>\n" +
+    "    </value>\n" +
+    "    <next>\n" +
+    "      <block type=\"controls_whileUntil\" id=\"whileTimer\">\n" +
+    "        <field name=\"MODE\">WHILE</field>\n" +
+    "        <value name=\"BOOL\">\n" +
+    "          <block type=\"logic_compare\" id=\"eFc@2TF#5d;iF$,vWnJw\">\n" +
+    "            <field name=\"OP\">GT</field>\n" +
+    "            <value name=\"A\">\n" +
+    "              <block type=\"variables_get\" id=\"nYYPW1HD@kPO=J_d|=?B\">\n" +
+    "                <field name=\"VAR\" id=\"2B~QvD0PXYI-cO8Iklgj\">timer</field>\n" +
+    "              </block>\n" +
+    "            </value>\n" +
+    "            <value name=\"B\">\n" +
+    "              <shadow type=\"math_number\" id=\",Mi?i)76MQ~5PgZsO,]F\">\n" +
+    "                <field name=\"NUM\">0</field>\n" +
+    "              </shadow>\n" +
+    "            </value>\n" +
+    "          </block>\n" +
+    "        </value>\n" +
+    "        <statement name=\"DO\">\n" +
+    "          <block type=\"text_print\" id=\"|vo|+4bRcnF9|**4dje}\">\n" +
+    "            <value name=\"TEXT\">\n" +
+    "              <block type=\"text_join\" id=\"n0%kkK+Gv;?/M-0LA+up\">\n" +
+    "                <mutation items=\"2\"></mutation>\n" +
+    "                <value name=\"ADD0\">\n" +
+    "                  <shadow type=\"text\" id=\"~c$X7dJ,LGjUoeTNR3Tl\">\n" +
+    "                    <field name=\"TEXT\">Rocket</field>\n" +
+    "                  </shadow>\n" +
+    "                </value>\n" +
+    "                <value name=\"ADD1\">\n" +
+    "                  <block type=\"variables_get\" id=\"cpqhG{+N}(w|ItE0qd[4\">\n" +
+    "                    <field name=\"VAR\" id=\"2B~QvD0PXYI-cO8Iklgj\">timer</field>\n" +
+    "                  </block>\n" +
+    "                </value>\n" +
+    "              </block>\n" +
+    "            </value>\n" +
+    "            <next>\n" +
+    "              <block type=\"variables_set\" id=\"NWBTRjr_+(!oQ_Q4IG~0\">\n" +
+    "                <field name=\"VAR\" id=\"2B~QvD0PXYI-cO8Iklgj\">timer</field>\n" +
+    "                <value name=\"VALUE\">\n" +
+    "                  <block type=\"math_arithmetic\" id=\"s`9EK/vhu^v[lu5IjK!^\">\n" +
+    "                    <field name=\"OP\">MINUS</field>\n" +
+    "                    <value name=\"A\">\n" +
+    "                      <block type=\"variables_get\" id=\"HrzOB8ns(eZ9xQk+ojh(\">\n" +
+    "                        <field name=\"VAR\" id=\"2B~QvD0PXYI-cO8Iklgj\">timer</field>\n" +
+    "                      </block>\n" +
+    "                    </value>\n" +
+    "                    <value name=\"B\">\n" +
+    "                      <shadow type=\"math_number\" id=\"2$;qq8@Z=.H7hkvgct;8\">\n" +
+    "                        <field name=\"NUM\">1</field>\n" +
+    "                      </shadow>\n" +
+    "                    </value>\n" +
+    "                  </block>\n" +
+    "                </value>\n" +
+    "              </block>\n" +
+    "            </next>\n" +
+    "          </block>\n" +
+    "        </statement>\n" +
+    "        <next>\n" +
+    "          <block type=\"controls_repeat_ext\" id=\"C(A!k6VWPb0l,{Qri/Q-\">\n" +
+    "            <value name=\"TIMES\">\n" +
+    "              <shadow type=\"math_number\" id=\"`5i4||:BnGfljQhV?OA$\">\n" +
+    "                <field name=\"NUM\">10</field>\n" +
+    "              </shadow>\n" +
+    "            </value>\n" +
+    "            <statement name=\"DO\">\n" +
+    "              <block type=\"text_print\" id=\"osN!*mEC+dN/cG$wjIOP\">\n" +
+    "                <value name=\"TEXT\">\n" +
+    "                  <shadow type=\"text\" id=\"O+W4T2T8eOU;4+5nsu*x\">\n" +
+    "                    <field name=\"TEXT\">GO!</field>\n" +
+    "                  </shadow>\n" +
+    "                </value>\n" +
+    "              </block>\n" +
+    "            </statement>\n" +
+    "            <next>\n" +
+    "              <block type=\"text_print\" id=\"PtkDo|W8-Zk3%0rgoHW2\">\n" +
+    "                <value name=\"TEXT\">\n" +
+    "                  <shadow type=\"text\" id=\"hm1bZj)/a6{c!D!Hgjra\">\n" +
+    "                    <field name=\"TEXT\">abc</field>\n" +
+    "                  </shadow>\n" +
+    "                </value>\n" +
+    "                <next>\n" +
+    "                  <block type=\"controls_if\" id=\"}qb4uw[/YqP=KnB9wyN^\">\n" +
+    "                    <value name=\"IF0\">\n" +
+    "                      <block type=\"logic_compare\" id=\"6WZD#M[(V8+E_HA:zT,t\">\n" +
+    "                        <field name=\"OP\">LTE</field>\n" +
+    "                        <value name=\"A\">\n" +
+    "                          <block type=\"math_arithmetic\" id=\"Sg~=0muvm)L3A/_:86Wh\">\n" +
+    "                            <field name=\"OP\">ADD</field>\n" +
+    "                            <value name=\"A\">\n" +
+    "                              <shadow type=\"math_number\" id=\"aR3pM74:u0/rm*]ngsj(\">\n" +
+    "                                <field name=\"NUM\">1</field>\n" +
+    "                              </shadow>\n" +
+    "                            </value>\n" +
+    "                            <value name=\"B\">\n" +
+    "                              <shadow type=\"math_number\" id=\"-40F7Gxcls/(o_YjY;po\">\n" +
+    "                                <field name=\"NUM\">1</field>\n" +
+    "                              </shadow>\n" +
+    "                            </value>\n" +
+    "                          </block>\n" +
+    "                        </value>\n" +
+    "                        <value name=\"B\">\n" +
+    "                          <block type=\"math_number\" id=\"RP@EaY$|?E#ksm#eB:nJ\">\n" +
+    "                            <field name=\"NUM\">123</field>\n" +
+    "                          </block>\n" +
+    "                        </value>\n" +
+    "                      </block>\n" +
+    "                    </value>\n" +
+    "                  </block>\n" +
+    "                </next>\n" +
+    "              </block>\n" +
+    "            </next>\n" +
+    "          </block>\n" +
+    "        </next>\n" +
+    "      </block>\n" +
+    "    </next>\n" +
+    "  </block>\n" +
+    "  <block type=\"variables_set\" id=\"setPet\" x=\"70\" y=\"430\">\n" +
+    "    <field name=\"VAR\" id=\"_B_E*Y0K$9o[3/J~k(_g\">pet</field>\n" +
+    "    <value name=\"VALUE\">\n" +
+    "      <shadow type=\"text\" id=\"gEOF?l%X7AjXqlK)9*Iq\">\n" +
+    "        <field name=\"TEXT\">cat</field>\n" +
+    "      </shadow>\n" +
+    "    </value>\n" +
+    "    <next>\n" +
+    "      <block type=\"controls_if\" id=\"ifCat\">\n" +
+    "        <value name=\"IF0\">\n" +
+    "          <block type=\"logic_compare\" id=\"r,2*m(rP`oc=^5jaE9Nz\">\n" +
+    "            <field name=\"OP\">EQ</field>\n" +
+    "            <value name=\"A\">\n" +
+    "              <block type=\"variables_get\" id=\"NP3-eKOi-c}$G~5e]J5N\">\n" +
+    "                <field name=\"VAR\" id=\"_B_E*Y0K$9o[3/J~k(_g\">pet</field>\n" +
+    "              </block>\n" +
+    "            </value>\n" +
+    "            <value name=\"B\">\n" +
+    "              <shadow type=\"text\" id=\"qh;?3_G_6?5sz()zP[$O\">\n" +
+    "                <field name=\"TEXT\">cat</field>\n" +
+    "              </shadow>\n" +
+    "            </value>\n" +
+    "          </block>\n" +
+    "        </value>\n" +
+    "        <statement name=\"DO0\">\n" +
+    "          <block type=\"text_print\" id=\"F}GL*P[.?@XEF-NI3q~5\">\n" +
+    "            <value name=\"TEXT\">\n" +
+    "              <shadow type=\"text\" id=\"%cavq,2Y=mpB9?A#b?i1\">\n" +
+    "                <field name=\"TEXT\">Meow!</field>\n" +
+    "              </shadow>\n" +
+    "            </value>\n" +
+    "          </block>\n" +
+    "        </statement>\n" +
+    "      </block>\n" +
+    "    </next>\n" +
+    "  </block>\n" +
+    "  <block type=\"controls_if\" id=\"x~q)#M]q_7o*o;DixTS_\" x=\"70\" y=\"570\">\n" +
+    "    <statement name=\"DO0\">\n" +
+    "      <block type=\"controls_if\" id=\"N,-|P@|a3-S=e(8pi`=%\"></block>\n" +
+    "    </statement>\n" +
+    "  </block>\n" +
     "</xml>\n";
